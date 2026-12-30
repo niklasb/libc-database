@@ -360,7 +360,7 @@ requirements_pkg() {
 
 get_apk() {
   local url="$1"
-  local info="$2"229
+  local info="$2"
   local pkgname="$3"
   local tmp=$(mktemp -d)
   echo "Getting $info"
